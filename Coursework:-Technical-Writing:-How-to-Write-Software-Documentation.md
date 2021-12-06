@@ -1,0 +1,1 @@
+This GitHub repository of Technical Writing coursework, assigned by instructor Jordan Stanchev, demonstrates Ann Shui's understanding of the course.
