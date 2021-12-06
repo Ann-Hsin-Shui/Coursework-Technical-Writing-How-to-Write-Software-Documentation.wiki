@@ -1,6 +1,6 @@
 # Referencing YouTube
 
-The following example is a YouTube link for the [Inland Urban Forest Council](https://inlandurbanforestcouncil.org/).
+The wiki shows a YouTube link for the [Inland Urban Forest Council](https://inlandurbanforestcouncil.org/).
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=ymotscGDxtc">
@@ -8,6 +8,6 @@ The following example is a YouTube link for the [Inland Urban Forest Council](ht
       </a>
 </div>
 
-Check out the Inland Urban Forest Council [FaceBook page](https://www.facebook.com/InlandUrbanForestCouncil/).
+Check out the Inland Urban Forest Council's [FaceBook](https://www.facebook.com/InlandUrbanForestCouncil/) page.
 
 Note: The author has no affiliation with the Inland Urban Forest Council.
