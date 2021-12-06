@@ -1,4 +1,4 @@
-# Table Creation format
+# Table Creation Format
 
 1) Use the formula below.
 
