@@ -3,11 +3,11 @@
 ##  Exercise
 [_This is the assignment shown below. The instructor provided the normal-styled text in this section. I changed the italicized text in brackets._]
 Write an instruction that will let a beginner user start the calculator application on your mobile phone using the principles [_below_]:
-1) Who are you writing for? My target user is: [_beginner users who have never used the calculator app on an iPhone._]
-2) What information does my user need? [_A step-by-step user guide on how to open and use the app_]
-3) I am going to use [_the style guide from Lesson 8: Creating a Style Guide_] style.
+1) Who are you writing for? My target user is: [_a beginner user who has never used the calculator app on an iPhone. I call this persona Margo._]
+2) What information does my user need? [_A step-by-step user guide on how to open and use the app._]
+3) I am going to use [_the style guide from Lesson 8: Creating a Style Guide in an informal_] style.
 4) I am going to develop a [_user manual_] deliverable.
-5) I shall create my instructions using [_GitHub_]
+5) I shall create my instructions using [_a Wiki GitHub wiki._]
 6) I shall structure my content in the following way:
    a) [_How to find the calculator app._]
    b) [_How to open the calculator app._]
