@@ -1,5 +1,7 @@
 # Adding Links
 
+This wiki tells readers how to add a link.
+
 ## URL Link
 
 1) Click the link icon.
