@@ -2,7 +2,7 @@
 
 ### Summary
 
-This wiki will show the basic features of the calculator app.
+This wiki shows the basic features of the calculator app.
 
 ![Image of Calculator App](https://github.com/Ann-Hsin-Shui/Coursework-Technical-Writing-How-to-Write-Software-Documentation/blob/main/Calculator%20App%20Image.jpg)
 
