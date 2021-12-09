@@ -1,4 +1,6 @@
-# Table Creation Format
+# Creating Tables
+
+This wiki shows me the formula for creating a table in Wiki Github.
 
 1) Use the formula below.
 
