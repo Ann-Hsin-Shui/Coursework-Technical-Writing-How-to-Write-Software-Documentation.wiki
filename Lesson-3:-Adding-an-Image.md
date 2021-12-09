@@ -1,5 +1,7 @@
 # How to Add an Image
 
+This wiki shows how to add an image into a Github wiki document.
+
 1) Go to the Code tab.
 
 2) Upload an image and commit changes.
