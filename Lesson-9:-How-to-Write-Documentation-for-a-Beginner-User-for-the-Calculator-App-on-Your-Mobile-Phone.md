@@ -1,5 +1,7 @@
 # How to Write Documentation for a Beginner User for the Calculator App on Your Mobile Phone
 
+This wiki shows an exercise that will help me focus my writing as a technical writer by deciding who I am writing for, what the information reader needs.
+
 ##  Exercise
 [_This is the assignment shown below. The instructor provided the normal-styled text in this section. I changed the italicized text in brackets._]
 Write an instruction that will let a beginner user start the calculator application on your mobile phone using the principles [_below_]:
