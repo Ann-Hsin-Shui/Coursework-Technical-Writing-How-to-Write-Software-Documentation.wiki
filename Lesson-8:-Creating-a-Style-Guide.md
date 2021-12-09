@@ -11,7 +11,8 @@ The documentation text for the documentation is in standard text format.
 The subsequent headings will be in h2.
 
 ## Lists
-The lists are numbered only when sequential.
+The lists are numbered only when sequential or quoted from a source with a numbered list.
+Sub-lists under numbered lists will use lower-case letters.
 All other lists are bullet-pointed.
 
 ## Images & Tables
