@@ -1,5 +1,7 @@
 # Style Guide
 
+This wiki is a sample of a style guide for writing documentation.
+
 ## Document Title
 The document title appears under "title" in GitHub.
 The document title repeats in h1 without reference to the lesson number in the body of the text.
