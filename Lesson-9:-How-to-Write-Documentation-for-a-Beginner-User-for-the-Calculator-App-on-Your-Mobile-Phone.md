@@ -13,6 +13,9 @@ Write an instruction that will let a beginner user start the calculator applicat
    b) [_How to open the calculator app._]
    c) [_How to use the calculator app._]
 
+## Short Description
+The information below shows how to start using the iPhone calculator app.
+
 ## How to Find the Calculator App
 1) Turn on and log in to your iPhone.
 2) Look for the iPhone calculator app image that looks like this:
