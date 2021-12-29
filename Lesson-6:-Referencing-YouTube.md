@@ -24,7 +24,7 @@ To link a website:
 
 Examples are shown above with links to "Inland Urban Forest Council" and Inland Urban Forest Council's "FaceBook".
 
-To link a YouTube video use the code below as a template:
+To link a YouTube video using the code below as a template:
 
 ![Link Image](https://github.com/Ann-Hsin-Shui/Coursework-Technical-Writing-How-to-Write-Software-Documentation/blob/main/Code%20for%20Link%20with%20Thumbnail.jpg)
 
